@@ -8,9 +8,12 @@
 
 ## 1. Installation
 
-Use the Python environment associated with your notebook. Run this command from `packages/ctpd`, where the wheel is in `dist`. Adjust the path if you downloaded it elsewhere.
+Use the Python environment associated with your notebook. Run this command from the repository root directory, where the wheel is in `dist`. Adjust the path if you downloaded it elsewhere.
 
 ```bash
+git clone https://github.com/FWomics/CellTimePredNet.git
+cd CellTimePredNet
+
 python -m pip install "./dist/celltimeprednet-0.1.6-py3-none-any.whl[scvi]"
 ```
 
