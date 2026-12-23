@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "celltimeprednet"
+version = "0.1.6"
+description = "CTPD: stage-supervised single-cell progression and reproducible context inference"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "pandas>=2", "scipy>=1.10", "h5py>=3.8", "anndata>=0.10", "torch>=2.1", "matplotlib>=3.7", "tensorboard>=2.12"]
+
+[project.optional-dependencies]
+scvi = ["scvi-tools>=1.1", "scanpy>=1.10", "scikit-misc>=0.3"]
+
+[project.scripts]
+ctpd = "ctpd.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+ctpd = ["r/*.R"]
+
+
