@@ -166,7 +166,7 @@ ctpd.pl.gene_programs(
 
 Defaults label up to five genes per program with the highest correlation to its mean curve, and the first three significant GO terms ranked by BH-adjusted P < 0.05. Additions preserve these defaults; loading `plot_config.json` is unnecessary. Numbers refer to the original programs in this analysis, regardless of display order. Explicit `mark_genes` replaces the default gene labels.
 
-## 8. Module
+## 8. Modules
 
 ```python
 modules = ctpd.tl.modules(
@@ -181,4 +181,5 @@ ctpd.pl.modules(
     show=True,
 )
 ```
+
 
