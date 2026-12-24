@@ -80,7 +80,7 @@ Splitting is by real sample, with at least two independent samples per stage. If
 Epoch 001/120 | loss=0.056069 | duration=00:01:03
 ```
 
-`loss` is the mean optimization-step MSE for that epoch. TensorBoard records only step and epoch training loss. Run `infer`, `aggregate`, and `evaluate` once after training. Model, sampling and optimization are unchanged.
+`loss` is the mean optimization-step MSE for that epoch. TensorBoard records only step and epoch training loss. Run `infer`, `aggregate`, and `evaluate` once after training. Model, sampling and optimization are unchanged. 
 
 ## 5. Infer all cells, aggregate, and evaluate
 
